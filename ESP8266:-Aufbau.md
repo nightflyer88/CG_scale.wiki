@@ -25,7 +25,7 @@ Als Beispiel gibt es hier einigen Varianten zum 3D-Drucken:
 
 Oder eine Version gefräst aus Sperrholz:
 
-![CG Scale](https://raw.githubusercontent.com/nightflyer88/CG_scale/master/Doc/img/CG_Scale_wood.jpeg)
+![CG Scale](https://raw.githubusercontent.com/nightflyer88/CG_scale/master/Doc/img_DE/CG_Scale_wood.jpeg)
 
 **Mechanische Anordnung:**
 
