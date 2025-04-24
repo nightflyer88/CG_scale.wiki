@@ -4,4 +4,4 @@ Damit die CG scale den Schwerpunkt ermitteln kann, müssen noch ein paar mechani
 
 Danach die Werte oben rechts speichern.
 
-![cgscale_settings](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img/cgscale_settings_mechanic.png)
+![cgscale_settings](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img_DE/cgscale_settings_mechanic.png)
