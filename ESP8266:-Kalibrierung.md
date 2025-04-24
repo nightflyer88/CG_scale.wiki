@@ -12,4 +12,4 @@ Man kalibriert anhand eines Referenzgewichts jede einzelne Wiegezelle. Das Gewic
 
 _Kalibrierfaktor = KalFaktorAlt / (RefGewicht / IstGewicht)_
 
-![cgscale_settings](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img/cgscale_settings_mechanic.png)
+![cgscale_settings](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img_DE/cgscale_settings_mechanic.png)
