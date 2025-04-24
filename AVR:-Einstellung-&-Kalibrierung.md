@@ -4,11 +4,11 @@ Die Parameter werden per serieller Schnittstellen parametriert. Das Arduino Boar
 
 **Werkzeuge > Serieller Monitor**
 
-![open_serial_monitor](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img/open_serial_monitor.png)
+![open_serial_monitor](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img_DE/open_serial_monitor.png)
 
 Ab Version 2.x die Baudrate auf 115200 einstellen, bei älteren Versionen auf 9600. Es erscheint nun ein simples Text Menü. Man gibt die Menünummer ein (mit Enter bestätigen), und es erscheint der entsprechende Wert den man ändern möchte.
 
-![menu](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img/serial_menu.png)
+![menu](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img_DE/serial_menu.png)
 
 Zuerst müssen die mechanischen Dimensionen definiert werden, also Menü 1-4. Die Batteriespannung wird mit den Menüs 11-13 eingestellt. Alle Parameter werden im internen EEprom gespeichert und gehen auch nach einem Softwareupdate nicht verloren.
 
