@@ -4,24 +4,24 @@ Um die [Firmware](https://github.com/nightflyer88/CG_scale/releases) auf das Ard
 
 **Sketch > Bibliotheken einbinden > Bibliotheken verwalten...**
 
-![lib_manager](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img/lib_manager.png)
+![lib_manager](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img_DE/lib_manager.png)
 
 Nun nach **HX711** suchen und die lib von Olav Kallhovd installieren:
 
-![hx711](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img/hx711_lib.png)
+![hx711](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img_DE/hx711_lib.png)
 
 Danach nach **u8g2** suchen, und die lib von Oliver installieren:
-![u8g2](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img/u8g2_lib.png)
+![u8g2](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img_DE/u8g2_lib.png)
 
 ### Firmware laden
 
 Die neuste [Firmware](https://github.com/nightflyer88/CG_scale/releases) herunterladen, zip-Ordner entpacken und den Ordner auf **CG_scale** umbenennen, sonst kommt anschliessend eine Fehlermeldung beim öffnen der Projektdatei. Nun die Arduino IDE starten und die Datei **CG_scale.ino** öffnen. Danach das Arduino Board per USB am Computer anschliessen, und unter Werkzeuge das entsprechende Board sowie Port auswählen. 
 
-![arduino_board](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img/arduino_board.png)
+![arduino_board](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img_DE/arduino_board.png)
 
 Jetzt kann oben links mit dem Pfeil die Firmware hochgeladen werden. Wurde der Uploadvorgang ohne Fehlermeldung abgeschlossen, hat man alles richtig gemacht, und die CG scale funktioniert.
 
-![arduino_upload](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img/arduino_upload.png)
+![arduino_upload](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img_DE/arduino_upload.png)
 
 ### Firmware Update
 
