@@ -15,7 +15,7 @@ Je nach gewünschtem Messbereich können die Wiegezellen nach belieben dimension
 
 
 #### Elektroschema:
-![schema](https://raw.githubusercontent.com/nightflyer88/CG_scale/master/Doc/CG_scale_schema.png)
+![schema](https://raw.githubusercontent.com/nightflyer88/CG_scale/master/Doc/Fritzing/CG_scale_schema.png)
 
 Werden nur zwei Wiegezellen benötigt, so wird Zelle nr. 3 weggelassen. Wird die Spannungsmessung nicht benötig, können die beiden Wiederstände R1 und R2 weggelassen werden. Werden andere Wiederstände verwendet, müssen die Werte in den Einstellungen angepasst werden.
 
