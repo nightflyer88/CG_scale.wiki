@@ -11,10 +11,10 @@ Die wichtigsten Funktionen:
 - Parameter werden dauerhaft im EEprom gespeichert, und müssen nach einem Softwareupdate nicht neu parametriert werden
 - nur wenige Bauteile erforderlich, dadurch schnell und einfach aufgebaut
 
-![init](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img/cgScale_init.jpeg)
-![run](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img/cgScale.jpeg)
-![cgscale_home](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img/cgscale_home.png)
-![cgscale_models](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img/cgscale_models.png)
-![cgscale_settings](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img/cgscale_settings.png)
-![cgscale_models](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img/CG_Scale_wood.jpeg)
-![cgscale_models](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img/CG_Scale_ASW20.jpeg)
+![init](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img_DE/cgScale_init.jpeg)
+![run](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img_DE/cgScale.jpeg)
+![cgscale_home](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img_DE/cgscale_home.png)
+![cgscale_models](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img_DE/cgscale_models.png)
+![cgscale_settings](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img_DE/cgscale_settings.png)
+![cgscale_models](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img_DE/CG_Scale_wood.jpeg)
+![cgscale_models](https://github.com/nightflyer88/CG_scale/blob/master/Doc/img_DE/CG_Scale_ASW20.jpeg)
